@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/stayhealthy/static/css/main.e0854247.css",
+    "main.js": "/stayhealthy/static/js/main.f4296c07.js",
+    "static/js/787.12beb211.chunk.js": "/stayhealthy/static/js/787.12beb211.chunk.js",
+    "index.html": "/stayhealthy/index.html",
+    "main.e0854247.css.map": "/stayhealthy/static/css/main.e0854247.css.map",
+    "main.f4296c07.js.map": "/stayhealthy/static/js/main.f4296c07.js.map",
+    "787.12beb211.chunk.js.map": "/stayhealthy/static/js/787.12beb211.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.e0854247.css",
+    "static/js/main.f4296c07.js"
+  ]
+}
